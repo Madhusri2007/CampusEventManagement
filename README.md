@@ -19,3 +19,14 @@ to introduce a Campus Event Management System.
 
 ## Live Website
 Add your GitHub Pages URL here.
+## Project Update
+
+This Campus Event Management website helps students
+view upcoming campus events and explore event details.
+
+Technologies Used:
+- HTML
+- CSS
+- JavaScript
+
+Developed as part of a Git and Web Development assignment.
